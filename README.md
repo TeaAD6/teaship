@@ -33,7 +33,7 @@ Full documentation: https://changelog-api.adelateasestak.workers.dev/docs
 
 ## MCP
 
-Endpoint: `https://changelog-api.adelateasestak.workers.dev/mcp` (Starter and Pro plans). Example for clients that accept remote servers with headers:
+Endpoint: `https://changelog-api.adelateasestak.workers.dev/mcp` (works on every plan for now, including Free). Example for clients that accept remote servers with headers:
 
 ```json
 {
@@ -56,13 +56,15 @@ More clients (Claude Desktop via `mcp-remote`) in the [docs](https://changelog-a
 
 ## Pricing
 
+Only the Free plan is open today. Starter and Pro are **coming soon** and can't be bought yet; their prices are planned.
+
 | Plan    | Price     | Requests / month | Over the limit     | MCP |
 |---------|-----------|------------------|--------------------|-----|
-| Free    | $0        | 500              | blocked            | no  |
+| Free    | $0        | 500              | blocked            | yes, for now |
 | Starter | $9/month  | 5,000            | $2 per 1,000 extra | yes |
 | Pro     | $29/month | 15,000           | $2 per 1,000 extra | yes |
 
-Only successful responses count. Billing by Stripe, cancel any time.
+Only successful responses count.
 
 ## Feedback
 
