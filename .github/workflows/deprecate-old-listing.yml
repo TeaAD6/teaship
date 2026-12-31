@@ -1,4 +1,4 @@
-# One-off: marks the old registry name io.github.TeaAD6/changelog-api as deprecated (renamed to teaship).
+# One-off (retry with confirmation): marks the old registry name io.github.TeaAD6/changelog-api as deprecated (renamed to teaship).
 name: Deprecate old MCP listing
 on:
   workflow_dispatch:
@@ -17,4 +17,4 @@ jobs:
       - name: Log in (GitHub OIDC)
         run: ./mcp-publisher login github-oidc
       - name: Deprecate
-        run: ./mcp-publisher status --status deprecated --all-versions --message "Renamed to io.github.TeaAD6/teaship" io.github.TeaAD6/changelog-api
+        run: echo y | ./mcp-publisher status --status deprecated --all-versions --message "Renamed to io.github.TeaAD6/teaship" io.github.TeaAD6/changelog-api
