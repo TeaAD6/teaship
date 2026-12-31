@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.TeaAD6/teaship",
   "description": "Teaship: store, search and publish release notes from AI tools.",
-  "version": "1.2.1",
+  "version": "1.2.0",
   "repository": {
     "url": "https://github.com/TeaAD6/teaship",
     "source": "github"
@@ -14,7 +14,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer API key (clk_...). Free key: https://changelog-api.adelateasestak.workers.dev/#start",
+          "description": "Bearer API key (clk_...), Starter or Pro plan",
           "isRequired": true,
           "isSecret": true
         }
